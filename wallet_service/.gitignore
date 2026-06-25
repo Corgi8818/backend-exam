@@ -1,0 +1,7 @@
+# 編譯產物
+/wallet_service
+*.test
+*.out
+
+# 本機環境設定
+.env
