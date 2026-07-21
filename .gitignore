@@ -1,0 +1,8 @@
+# Go 編譯產物
+/assembly_line/assembly_line
+/trim_all_strings/trim_all_strings
+/wallet_service/wallet_service
+*.exe
+
+# 環境變數
+.env
